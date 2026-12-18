@@ -1,0 +1,34 @@
+# Single-city launch (Hyderabad). Illustrative planning assumptions, not observed data.
+# Monetary values in INR per month.
+
+mau_month1: 8000
+mau_growth: 0.14          # month-on-month, organic + campus partnerships
+mau_cap: 250000
+
+vendors_month1: 150
+vendor_growth: 0.12
+vendor_cap: 4000
+
+premium_conversion: 0.020 # consumers on "Foodie Pass" (curated trails, offers)
+premium_price: 49
+
+vendor_paid_share: 0.15   # vendors on "Featured Stall" plan
+vendor_price: 299
+
+sessions_per_user: 6
+ad_slots_per_session: 2
+cpm: 60
+ad_fill_rate: 0.6
+
+delivery_adoption: 0.05   # share of MAU ordering via partner delivery in a month
+orders_per_delivery_user: 2.5
+avg_order_value: 180
+commission_rate: 0.12
+
+uncertain_leaves:          # [low, high] for sensitivity; base value is the point above
+  mau_growth: [0.08, 0.20]
+  premium_conversion: [0.005, 0.040]
+  vendor_paid_share: [0.05, 0.25]
+  cpm: [30, 100]
+  delivery_adoption: [0.02, 0.10]
+  commission_rate: [0.08, 0.18]

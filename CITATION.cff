@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Street Food Finder: Product Case Study"
+abstract: "User research, segmentation, MVP PRD, user flows, wireframes and a revenue metric-tree model for a street-food discovery app."
+authors:
+  - family-names: Agarwal
+    given-names: Dhairya
+    affiliation: "BITS Pilani, Hyderabad Campus"
+date-released: 2026-12-18
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/YOUR_USERNAME/"
+keywords:
+  - product management
+  - PRD
+  - user research
+  - metric tree
+  - case study
